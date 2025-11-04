@@ -25,7 +25,7 @@ describe('Health Controller', () => {
         expect.objectContaining({
           status: 'ok',
           service: 'smartflowsystems-backend',
-          timestamp: expect.any(String),
+          timestamp: expect.any(String) as string,
         })
       );
     });
@@ -39,8 +39,8 @@ describe('Health Controller', () => {
       expect(jsonMock).toHaveBeenCalledWith(
         expect.objectContaining({
           status: 'ready',
-          timestamp: expect.any(String),
-          checks: expect.any(Object),
+          timestamp: expect.any(String) as string,
+          checks: expect.any(Object) as object,
         })
       );
     });
